@@ -205,6 +205,6 @@ VITE_API_BASE_URL=http://localhost:5000/api/v1
 
 Este projeto está licenciado sob a Licença MIT - consulta o ficheiro [LICENSE](LICENSE) para mais detalhes.
 
-**Aviso Legal:** *O desenvolvimento desta ferramenta tem fins estritamente educacionais e de defesa. O uso indevido contra alvos não autorizados constitui atividade ilegal segundo a legislação de crimes informáticos.*
+**Aviso Legal:** *O desenvolvimento desta ferramenta tem fins estritamente educacionais e de defesa. O uso indevido contra alvos não autorizados constitui atividade ilegal segundo a legislação de crimes informáticos.*        
 
 
