@@ -59,7 +59,7 @@ A plataforma utiliza uma arquitetura descentralizada de microsserviços, garanti
                              │
                              ▼
 ┌──────────────────────────────────────────────────────────┐
-│           Frontend: React + TypeScript + Vite             │
+│           Frontend: React + TypeScript + Vite            │
 │                   (Hospedado na Vercel)                  │
 └────────────────────────────┬─────────────────────────────┘
                              │
