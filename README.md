@@ -186,7 +186,6 @@ VITE_API_BASE_URL=http://localhost:5000/api/v1
 ```
 
 ---
-
 ## 🔐 Segurança e Boas Práticas
 
 - **Não Persistência de Dados Sensíveis:** O Sentinel não guarda credenciais capturadas durante a análise de endpoints.
