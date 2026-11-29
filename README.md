@@ -193,11 +193,9 @@ VITE_API_BASE_URL=http://localhost:5000/api/v1
 
 ---
 
-## 🔐 Segurança e Boas Práticas
 
-- **Não Persistência de Dados Sensíveis:** O Sentinel não guarda credenciais capturadas durante a análise de endpoints.
-- **Rate Limiting:** O motor possui limitadores de requisições configuráveis para evitar ataques acidentais de Negação de Serviço (DoS) aos alvos.
-- **Encriptação:** Palavras-passe são armazenadas utilizando algoritmos de hashing forte (`bcrypt`).
+
+
 
 ---
 
