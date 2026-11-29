@@ -59,7 +59,7 @@ A plataforma utiliza uma arquitetura descentralizada de microsserviços, garanti
                              │
                              ▼
 ┌──────────────────────────────────────────────────────────┐
-│           Frontend: React + TypeScript + Vite            │
+│           Frontend: React + TypeScript + Vite             │
 │                   (Hospedado na Vercel)                  │
 └────────────────────────────┬─────────────────────────────┘
                              │
@@ -144,12 +144,6 @@ A aplicação estará acessível em:
 - **Frontend:** `http://localhost:5173`
 - **Backend API:** `http://localhost:5000`
 
-
-
-## Latest Update
-
-This project is actively maintained.
-
 ---
 
 ### Opção 2: Instalação Manual
@@ -205,6 +199,10 @@ VITE_API_BASE_URL=http://localhost:5000/api/v1
 
 Este projeto está licenciado sob a Licença MIT - consulta o ficheiro [LICENSE](LICENSE) para mais detalhes.
 
-**Aviso Legal:** *O desenvolvimento desta ferramenta tem fins estritamente educacionais e de defesa. O uso indevido contra alvos não autorizados constitui atividade ilegal segundo a legislação de crimes informáticos.*        
+**Aviso Legal:** *O desenvolvimento desta ferramenta tem fins estritamente educacionais e de defesa. O uso indevido contra alvos não autorizados constitui atividade ilegal segundo a legislação de crimes informáticos.*
+
+
+
+
 
 
