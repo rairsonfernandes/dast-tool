@@ -144,6 +144,12 @@ A aplicação estará acessível em:
 - **Frontend:** `http://localhost:5173`
 - **Backend API:** `http://localhost:5000`
 
+
+
+## Latest Update
+
+This project is actively maintained.
+
 ---
 
 ### Opção 2: Instalação Manual
